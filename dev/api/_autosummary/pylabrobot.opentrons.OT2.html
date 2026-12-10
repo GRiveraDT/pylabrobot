@@ -26,8 +26,8 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
@@ -37,10 +37,10 @@
     <link rel="stylesheet" type="text/css" href="../../_static/plr_cards.css?v=ed9dfa64" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
     <script src="../../_static/documentation_options.js?v=3ce10a4d"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
@@ -50,7 +50,7 @@
     <script src="../../_static/plr_devices.js?v=ba1a2da2"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'api/_autosummary/pylabrobot.opentrons.OT2';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://docs.pylabrobot.org/dev/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -640,16 +640,19 @@ operations are exposed on <code class="docutils literal notranslate"><span class
 <tr class="row-odd"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.list_connected_modules.html#pylabrobot.opentrons.OT2.list_connected_modules" title="pylabrobot.opentrons.OT2.list_connected_modules"><code class="xref py py-obj docutils literal notranslate"><span class="pre">list_connected_modules</span></code></a>()</p></td>
 <td><p>Read connected module identities without loading modules into the run.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.set_rail_lights.html#pylabrobot.opentrons.OT2.set_rail_lights" title="pylabrobot.opentrons.OT2.set_rail_lights"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_rail_lights</span></code></a>(on)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.load_module.html#pylabrobot.opentrons.OT2.load_module" title="pylabrobot.opentrons.OT2.load_module"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_module</span></code></a>(module)</p></td>
+<td><p>Load a module into the run at the slot it stands in, and return its id there.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.set_rail_lights.html#pylabrobot.opentrons.OT2.set_rail_lights" title="pylabrobot.opentrons.OT2.set_rail_lights"><code class="xref py py-obj docutils literal notranslate"><span class="pre">set_rail_lights</span></code></a>(on)</p></td>
 <td><p>Turn the rail lights on or off.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.setup.html#pylabrobot.opentrons.OT2.setup" title="pylabrobot.opentrons.OT2.setup"><code class="xref py py-obj docutils literal notranslate"><span class="pre">setup</span></code></a>([skip_home])</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.setup.html#pylabrobot.opentrons.OT2.setup" title="pylabrobot.opentrons.OT2.setup"><code class="xref py py-obj docutils literal notranslate"><span class="pre">setup</span></code></a>([skip_home])</p></td>
 <td><p>Connect, discover and bind pipettes to a run, and optionally home.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.stop.html#pylabrobot.opentrons.OT2.stop" title="pylabrobot.opentrons.OT2.stop"><code class="xref py py-obj docutils literal notranslate"><span class="pre">stop</span></code></a>()</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.stop.html#pylabrobot.opentrons.OT2.stop" title="pylabrobot.opentrons.OT2.stop"><code class="xref py py-obj docutils literal notranslate"><span class="pre">stop</span></code></a>()</p></td>
 <td><p>Stop the run and close the transport, retaining state if run shutdown fails.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.stop_run.html#pylabrobot.opentrons.OT2.stop_run" title="pylabrobot.opentrons.OT2.stop_run"><code class="xref py py-obj docutils literal notranslate"><span class="pre">stop_run</span></code></a>(run_id[, timeout])</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="pylabrobot.opentrons.OT2.stop_run.html#pylabrobot.opentrons.OT2.stop_run" title="pylabrobot.opentrons.OT2.stop_run"><code class="xref py py-obj docutils literal notranslate"><span class="pre">stop_run</span></code></a>(run_id[, timeout])</p></td>
 <td><p>Stop a run the robot holds and wait until the robot reports it finished.</p></td>
 </tr>
 </tbody>
@@ -761,8 +764,8 @@ operations are exposed on <code class="docutils literal notranslate"><span class
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -795,7 +798,7 @@ operations are exposed on <code class="docutils literal notranslate"><span class
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.25.0.
 </p></div>
       
     </div>
